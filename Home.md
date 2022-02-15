@@ -1,6 +1,6 @@
 Elenco dei documenti
 
-* Visione: descrizione degli obiettivi generali del progetto
+* [Visione](https://github.com/IngSW-unipv/Progetto-H22/wiki/Visione): descrizione degli obiettivi generali del progetto
 * Requisiti: documentazione dei requisiti
 * Casi d'uso: elenco e descrizione dei casi d'uso
 * Glossario: indice dei termini propri del progetto
