@@ -1,7 +1,7 @@
 Elenco dei documenti
 
 * [Visione](https://github.com/IngSW-unipv/Progetto-H22/wiki/0_Visione): descrizione degli obiettivi generali del progetto
-* Requisiti: documentazione dei requisiti
+* [Requisiti](https://github.com/IngSW-unipv/Progetto-H22/wiki/1_Requisiti): documentazione dei requisiti
 * Casi d'uso: elenco e descrizione dei casi d'uso
 * Glossario: indice dei termini propri del progetto
 * Modello di dominio: descrizione astratta del dominio applicativo
