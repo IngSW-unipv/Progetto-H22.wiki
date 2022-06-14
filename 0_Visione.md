@@ -1,4 +1,5 @@
-# Sistema di Prenotazione e Gestione di una Compagnia Aerea
+# Sistema di Prenotazione Voli per Aerospin
 
-Il trasporto aereo è un mercato in costante crescita nell’ambito mondiale: nonostante il forte arresto causato dalla pandemia di Covid-19, con le graduali riaperture e l’alleggerimento delle restrizioni, l’aereo sta tornando a essere il mezzo di trasporto più usato.
-Una nuova compagnia, Aerospin, necessita di un software per interfacciarsi con i clienti e i propri dipendenti: l’applicativo dovrà essere realizzato in forma di Software Desktop, standalone; il sistema verrà utilizzato da parte di personale qualificato della compagnia per la gestione interna, e da parte dei clienti per acquistare e gestire i propri viaggi.
+Una nuova compagnia, Aerospin, sullo stile delle moderne compagnie low cost vuole entrare nel mondo del trasporto aereo: sono alla ricerca di una soluzione che permetta di gestire, da parte del cliente, ogni possibile aspetto della sua prenotazione - dalla ricerca voli alla gestione degli ordini effettuati. Una volta completata la prenotazione (oppure una volta richiesta l’assistenza) i biglietti (o eventuali informazioni utili) verranno inviati via mail.
+Il nostro obbiettivo consiste nella realizzazione di una applicazione Client-Server, stand-alone, semplice, intuitiva ed efficace.
+L'implementazione consiste di un'interfaccia grafica attraverso la quale il cliente, dopo essersi autenticato, potrà effettuare una serie di operazioni e visualizzare particolari risultati.
