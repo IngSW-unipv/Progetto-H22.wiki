@@ -116,3 +116,67 @@ La descrizione dell’errore di inserimento non deve essere troppo specifica\
 
 **Frequency of Occurrence**: Ad ogni utilizzo del programma\
 **Open Issues**:
+
+***
+
+# Caso d’Uso CD4: Gestione Prenotazioni
+**Scope**: Sistema Gestione Prenotazione Aerospin\
+**Level**: Obiettivo Utente\
+**Primary Actor**: Cliente\
+**Stakeholders and Interests**:
+* Cliente: Vuole visualizzare informazioni riguardanti i suoi viaggi
+* Sistema: Elabora richieste utente
+
+**Preconditions**:
+* Il cliente dispone di connessione a internet
+* Il cliente si trova nella pagina `Home`
+* Il cliente è autenticato
+
+**Success Guarantee (or Postconditions)**: Informazioni fruite\
+**Main Success Scenario (or Basic Flow)**:
+1. Il cliente seleziona il pulsante `ACCOUNT`
+1. Il sistema restituisce l’elenco delle prenotazioni effettuate
+1. Il cliente può selezionare un particolare ordine e visualizzarne i dettagli
+
+**Extensions (or Alternative Flow)**:
+* Il cliente chiude l’applicazione in un qualsiasi momento
+* Il cliente non ha uno storico ordini, nessun ordine visualizzato
+
+**Special Requirements**:
+Interfaccia Utente semplice ed intuitiva\
+**Technology and Data Variation List**:\
+**Frequency of Occurrence**: Continuo\
+**Open Issues**:
+
+***
+
+# Caso d’uso CD5: Richiesta Assistenza
+**Scope**: Sistema Gestione Prenotazione Aerospin\
+**Level**: Obiettivo Utente\
+**Primary Actor**: Cliente\
+**Stakeholders and Interests**:
+* Cliente: vuole ricevere assistenza su un determinato tema
+* Sistema: elabora richieste utente
+
+**Preconditions**:
+* Il cliente dispone di connessione a internet
+* Il cliente si trova nella pagina “Home”
+* Il cliente è autenticato
+
+**Success Guarantee (or Postconditions)**: Richiesta inviata al supporto Aerospin via email\
+**Main Success Scenario (or Basic Flow)**:
+1. Il cliente seleziona il pulsante `ACCOUNT`
+1. Il cliente seleziona il pulsante `RICHIEDI ASSISTENZA`
+1. Il cliente seleziona l’argomento del problema
+1. Il cliente scrive un messaggio per il supporto nell’apposito campo 
+1. Il cliente seleziona il pulsante `INVIA`
+1. Il sistema, dopo il successo dell’operazione, avvisa il cliente
+1. Il cliente viene reindirizzato alla pagina `Account`
+
+**Extensions (or Alternative Flow)**:
+Il cliente chiude l’applicazione in un qualsiasi momento\
+**Special Requirements**:
+Interfaccia Utente semplice ed intuitiva\
+**Technology and Data Variation List**:
+**Frequency of Occurrence**: Continuo\
+**Open Issues**:
