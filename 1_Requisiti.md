@@ -24,10 +24,11 @@
 > * **L’interazione con l’utente deve essere garantita in tempi brevi**
 ## Requisiti Organizzativi
 > * **Il progetto verrà realizzato in linguaggio Java**
-> * **L’architettura del progettto segue il pattern MVC**
+> * **L’architettura del progetto segue il pattern MVC**
 > * **L’interfaccia grafica verrà realizzata con JavaFX**
-> * **La base dati viene hostata su Google Cloud Platform per garantire la disponibilità globale dei dati**
+> * **La base dati viene ospitata su Google Cloud Platform per garantire la disponibilità globale dei dati**
 > * **Verrà utilizzato MySQL per gestire la persistenza dei dati e Hibernate per l’Object-relational mapping**
+> * **Il pagamento non viene gestito internamente**
 ## Requisiti Esterni
 > * **Il sistema non deve visualizzare informazioni relative a ordini di altri utenti**
 > * **Il sistema deve impedire tecniche di SQL injection**
