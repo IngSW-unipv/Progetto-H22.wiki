@@ -1,5 +1,5 @@
 # Sistema di Prenotazione Voli per Aerospin
 
-Una nuova compagnia, Aerospin, sullo stile delle moderne compagnie low cost vuole entrare nel mondo del trasporto aereo: sono alla ricerca di una soluzione che permetta di gestire, da parte del cliente, ogni possibile aspetto della sua prenotazione - dalla ricerca voli alla gestione degli ordini effettuati. Una volta completata la prenotazione (oppure una volta richiesta l’assistenza) i biglietti (o eventuali informazioni utili) verranno inviati via mail.
-Il nostro obbiettivo consiste nella realizzazione di una applicazione Client-Server, stand-alone, semplice, intuitiva ed efficace.
+Una nuova compagnia, Aerospin, sullo stile delle moderne compagnie low cost vuole entrare nel mondo del trasporto aereo: sono alla ricerca di una soluzione che permetta di gestire, da parte del cliente, ogni possibile aspetto della sua prenotazione - dalla ricerca voli alla gestione degli ordini effettuati. Una volta completata la prenotazione (oppure una volta richiesta l’assistenza) i biglietti (o eventuali informazioni utili) verranno inviati via mail.\
+Il nostro obbiettivo consiste nella realizzazione di una applicazione Client-Server, stand-alone, semplice, intuitiva ed efficace.\
 L'implementazione consiste di un'interfaccia grafica attraverso la quale il cliente, dopo essersi autenticato, potrà effettuare una serie di operazioni e visualizzare particolari risultati.
