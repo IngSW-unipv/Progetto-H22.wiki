@@ -40,7 +40,46 @@
 * Gli input del cliente avvengono tramite l’uso di tastiera e mouse
 * Gli identificativi degli aeroporti devono seguire lo standard IATA
 * I dati del pagamento seguono seguono lo standard ISO/IEC 7812
-* Nel biglietto inviato viene stampato un QR Code 2D barcode format
+* Nel biglietto inviato viene stampato un QR Code 2D Barcode format
 
 **Frequency of Occurrence**: Continuo\
 **Open Issues**: Check-in
+
+***
+
+# Caso d’Uso CD2: Registrazione Utente
+**Scope**: Sistema Prenotazione Aerospin\
+**Level**: Obiettivo Utente\
+**Primary Actor**: Cliente\
+**Stakeholders and Interests**:
+* Cliente: vuole registrarsi in modo semplice per poter acquistare viaggi 
+* Sistema: elabora richieste del Cliente
+
+**Preconditions**: 
+* Il cliente dispone di connessione a internet
+* Il cliente si trova nella pagina `Home`
+
+**Success Guaranteed (o Postconditions)**: Registrazione avvenuta con successo\
+**Main Success Scenario (or Basic Flow)**:
+1. Il cliente seleziona il pulsante `Accedi`
+1. Il cliente inserisce le proprie credenziali
+1. Il cliente seleziona il pulsante `REGISTRATI`
+1. Il sistema dopo aver controllato la correttezza dei dati inseriti conferma l’avvenuta registrazione
+1. Il cliente viene reindirizzato alla pagina `Account`
+
+**Extensions (or Alternative Flow)**:
+* Il cliente chiude l’applicazione in un qualsiasi momento
+* In caso di errore nei dati inseriti il sistema suggerisce l’errore
+* Se viene inserita una email già in database, il sistema avvisa che l’utente è già esistente
+
+**Special Requirements**:
+Le descrizioni dei campi di inserimento devono essere di facile interpretazione\
+**Technology and Data Variation List**:
+* Il campo email deve seguire il formato valido (mail@esempio.dominio)
+* Il campo password deve seguire il formato valido (REGEX definito nel codice)
+**Frequency of Occurrence**: Singola\
+**Open Issues**:
+
+***
+
+# Caso d’Uso CD3: Autenticazione Utente
