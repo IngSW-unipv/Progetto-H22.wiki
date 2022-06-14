@@ -38,9 +38,9 @@
 
 **Technology and Data Variation List**:
 * Gli input del cliente avvengono tramite l’uso di tastiera e mouse
-* Gli identificativi degli aeroporti devono seguire lo standard IATA
-* I dati del pagamento seguono seguono lo standard ISO/IEC 7812
-* Nel biglietto inviato viene stampato un QR Code 2D Barcode format
+* Gli identificativi degli aeroporti devono seguire lo standard _IATA_
+* I dati del pagamento seguono seguono lo standard _ISO/IEC 7812_
+* Nel biglietto inviato viene stampato un _QR Code 2D Barcode format_
 
 **Frequency of Occurrence**: Continuo\
 **Open Issues**: Check-in
@@ -52,8 +52,8 @@
 **Level**: Obiettivo Utente\
 **Primary Actor**: Cliente\
 **Stakeholders and Interests**:
-* Cliente: vuole registrarsi in modo semplice per poter acquistare viaggi 
-* Sistema: elabora richieste del Cliente
+* Cliente: Vuole registrarsi in modo semplice per poter acquistare viaggi 
+* Sistema: Elabora richieste del Cliente
 
 **Preconditions**: 
 * Il cliente dispone di connessione a internet
@@ -75,11 +75,44 @@
 **Special Requirements**:
 Le descrizioni dei campi di inserimento devono essere di facile interpretazione\
 **Technology and Data Variation List**:
-* Il campo email deve seguire il formato valido (mail@esempio.dominio)
-* Il campo password deve seguire il formato valido (REGEX definito nel codice)
+* Il campo _email_ deve seguire il formato valido (mail@esempio.dominio)
+* Il campo _password_ deve seguire il formato valido (_REGEX_ definito nel codice)
+
 **Frequency of Occurrence**: Singola\
 **Open Issues**:
 
 ***
 
 # Caso d’Uso CD3: Autenticazione Utente
+**Scope**: Sistema Prenotazione Aerospin\
+**Level**: Obiettivo Utente\
+**Primary Actor**: Cliente\
+**Stakeholders and Interests**:
+* Cliente: Vuole autenticarsi per poter proseguire con gli acquisti
+* Sistema: Elabora richieste del Cliente
+
+**Preconditions**: 
+* Il cliente dispone di connessione a internet
+* Il cliente si trova nella pagina `Home`
+* Il cliente si è già registrato
+
+**Success Guaranteed (o Postconditions)**: Autenticazione avvenuta con successo\
+**Main Success Scenario (or Basic Flow)**:
+1. Il cliente seleziona il pulsante `Accedi`
+1. Il cliente inserisce le proprie credenziali
+1. Il cliente seleziona il pulsante `LOGIN`
+1. Il sistema controlla la correttezza dei dati inseriti
+1. Il cliente viene reindirizzato alla pagina `Account`
+
+**Extensions (or Alternative Flow)**:
+* Il cliente chiude l’applicazione in un qualsiasi momento
+* In caso di errore nei dati inseriti il sistema suggerisce l’errore
+
+**Special Requirements**:
+La descrizione dell’errore di inserimento non deve essere troppo specifica\
+**Technology and Data Variation List**:
+* Il campo _email_ deve seguire il formato valido (mail@esempio.dominio)
+* Il campo _password_ deve seguire il formato valido (_REGEX_ definito nel codice)
+
+**Frequency of Occurrence**: Ad ogni utilizzo del programma\
+**Open Issues**:
