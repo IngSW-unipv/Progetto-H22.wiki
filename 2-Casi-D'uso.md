@@ -52,8 +52,8 @@
 **Level**: Obiettivo Utente\
 **Primary Actor**: Cliente\
 **Stakeholders and Interests**:
-* Cliente: Vuole registrarsi in modo semplice per poter acquistare viaggi 
-* Sistema: Elabora richieste del Cliente
+* _**Cliente**_: Vuole registrarsi in modo semplice per poter acquistare viaggi 
+* _**Sistema**_: Elabora richieste del Cliente
 
 **Preconditions**: 
 * Il cliente dispone di connessione a internet
@@ -88,8 +88,8 @@ Le descrizioni dei campi di inserimento devono essere di facile interpretazione\
 **Level**: Obiettivo Utente\
 **Primary Actor**: Cliente\
 **Stakeholders and Interests**:
-* Cliente: Vuole autenticarsi per poter proseguire con gli acquisti
-* Sistema: Elabora richieste del Cliente
+* _**Cliente**_: Vuole autenticarsi per poter proseguire con gli acquisti
+* _**Sistema**_: Elabora richieste del Cliente
 
 **Preconditions**: 
 * Il cliente dispone di connessione a internet
@@ -124,8 +124,8 @@ La descrizione dell’errore di inserimento non deve essere troppo specifica\
 **Level**: Obiettivo Utente\
 **Primary Actor**: Cliente\
 **Stakeholders and Interests**:
-* Cliente: Vuole visualizzare informazioni riguardanti i suoi viaggi
-* Sistema: Elabora richieste utente
+* _**Cliente**_: Vuole visualizzare informazioni riguardanti i suoi viaggi
+* _**Sistema**_: Elabora richieste utente
 
 **Preconditions**:
 * Il cliente dispone di connessione a internet
@@ -155,12 +155,12 @@ Interfaccia Utente semplice ed intuitiva\
 **Level**: Obiettivo Utente\
 **Primary Actor**: Cliente\
 **Stakeholders and Interests**:
-* Cliente: vuole ricevere assistenza su un determinato tema
-* Sistema: elabora richieste utente
+* _**Cliente**_: vuole ricevere assistenza su un determinato tema
+* _**Sistema**_: elabora richieste utente
 
 **Preconditions**:
 * Il cliente dispone di connessione a internet
-* Il cliente si trova nella pagina “Home”
+* Il cliente si trova nella pagina `Home`
 * Il cliente è autenticato
 
 **Success Guarantee (or Postconditions)**: Richiesta inviata al supporto Aerospin via email\
