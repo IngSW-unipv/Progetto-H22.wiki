@@ -11,8 +11,5 @@ _**Prenotazione**_: E’ associata ad ogni biglietto generato: viaggio andata/ri
 
 _**Supporto Aerospin**_: Servizio di assistenza della compagnia che risponde alle richieste e supporta i clienti via email (h22aerospin@gmail.com) per qualsiasi esigenza
 
-_**Sistema**_: Questo software
-
-
 
 
