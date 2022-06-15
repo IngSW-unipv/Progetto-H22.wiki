@@ -6,5 +6,5 @@ Elenco dei documenti
 * [Glossario](https://github.com/IngSW-unipv/Progetto-H22/wiki/3-Glossario): indice dei termini propri del progetto
 * Modello di dominio: descrizione astratta del dominio applicativo
 * Architettura: descrizione dell'architettura del progetto
-* Progetto: documentazione di progetto (design)
+* [Progetto](https://github.com/IngSW-unipv/Progetto-H22/wiki/7-Progetto): documentazione di progetto (design)
 * Verifica e convalida: descrizione dei test
