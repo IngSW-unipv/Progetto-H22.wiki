@@ -86,26 +86,26 @@ Le descrizioni dei campi di inserimento devono essere di facile interpretazione\
 # Caso d’Uso CD3: Autenticazione Utente
 **Scope**: Sistema Prenotazione Aerospin\
 **Level**: Obiettivo Utente\
-**Primary Actor**: Cliente\
+**Primary Actor**: Cliente, Admin o Dipendente\
 **Stakeholders and Interests**:
-* _**Cliente**_: Vuole autenticarsi per poter proseguire con gli acquisti
-* _**Sistema**_: Elabora richieste del Cliente
+* _**Cliente**_: Vuole autenticarsi per poter utilizzare il servizio
+* _**Sistema**_: Elabora richieste dell'Utente
 
 **Preconditions**: 
-* Il cliente dispone di connessione a internet
-* Il cliente si trova nella pagina `Home`
-* Il cliente si è già registrato
+* L'utente dispone di connessione a internet
+* L'utente si trova nella pagina `Home`
+* L'utente si è già registrato
 
 **Success Guaranteed (o Postconditions)**: Autenticazione avvenuta con successo\
 **Main Success Scenario (or Basic Flow)**:
-1. Il cliente seleziona il pulsante `Accedi`
-1. Il cliente inserisce le proprie credenziali
-1. Il cliente seleziona il pulsante `LOGIN`
+1. L'utente seleziona il pulsante `Accedi`
+1. L'utente inserisce le proprie credenziali
+1. L'utente seleziona il pulsante `LOGIN`
 1. Il sistema controlla la correttezza dei dati inseriti
-1. Il cliente viene reindirizzato alla pagina `Account`
+1. L'utente viene reindirizzato alla pagina `Account`
 
 **Extensions (or Alternative Flow)**:
-* Il cliente chiude l’applicazione in un qualsiasi momento
+* L'utente chiude l’applicazione in un qualsiasi momento
 * In caso di errore nei dati inseriti il sistema suggerisce l’errore
 
 **Special Requirements**:
@@ -180,3 +180,35 @@ Interfaccia Utente semplice ed intuitiva\
 **Technology and Data Variation List**:
 **Frequency of Occurrence**: Continuo\
 **Open Issues**:
+
+# Caso d’uso CD6: Aggiunta Dipendente
+**Scope**: Sistema Amministratore\
+**Level**: Obiettivo Utente\
+**Primary Actor**: Amministratore\
+**Stakeholders and Interests**:
+* _**Amministratore**_: vuole aggiungere un nuovo dipendente
+* _**Sistema**_: elabora richieste utente
+
+**Preconditions**:
+* L'amministratore dispone di connessione a internet
+* L'amministratore si trova nella pagina `Account`
+* L'amministratore è autenticato
+
+**Success Guarantee (or Postconditions)**: Dipendente aggiunto\
+**Main Success Scenario (or Basic Flow)**:
+1. L'amministratore compila il campo `Email`
+1. L'amministratore compila il campo `Password`
+1. L'amministratore seleziona il tipo di dipendente da aggiungere
+1. L'amministratore seleziona il pulsante `Aggiungi`
+
+**Extensions (or Alternative Flow)**:
+* L'amministratore chiude l’applicazione in un qualsiasi momento
+* In caso di errore nei dati inseriti il sistema suggerisce l’errore
+* Se viene inserita una email già in database, il sistema avvisa che l’utente è già esistente 
+
+**Special Requirements**:
+Interfaccia Utente semplice ed intuitiva\
+**Technology and Data Variation List**:
+**Frequency of Occurrence**: Continuo\
+**Open Issues**:
+
