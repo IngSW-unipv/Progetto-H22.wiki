@@ -12,4 +12,5 @@
 
 
 # Entity Relationship Model of Database
-![uml_aerospin](https://user-images.githubusercontent.com/62029094/173782967-7982dc7a-4400-4a0d-a5af-44b3aab9548d.png)
+![173782967-7982dc7a-4400-4a0d-a5af-44b3aab9548d](https://user-images.githubusercontent.com/97560044/179758675-7490993c-3f1f-4027-8528-b9d6506c07e6.png)
+
