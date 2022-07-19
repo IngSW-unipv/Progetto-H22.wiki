@@ -43,3 +43,4 @@
 > * **Gli identificativi degli Aeroporti seguono Standard IATA**
 > * **I voli partono tra le ore 06:00 e le ore 23:00 (policy low-cost)**
 > * **Non è possibile acquistare voli di Andata Ritorno in giornata (policy low-cost)**
+> * **I dipendenti vengono identificati con numeri da 0 a 3
