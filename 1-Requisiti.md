@@ -6,6 +6,8 @@
 > * **L’utente deve potersi loggare (o registrare se è il primo utilizzo)**
 > * **L’utente deve poter visualizzare i viaggi precedenti e futuri, mostrandone particolari dettagli**
 > * **L’utente deve poter usare il form di assistenza dal quale può inviare una richiesta di supporto relativa a particolari problematiche**
+> * **L'utente amministratore deve poter loggare e aggiungere o modificare i dipendenti dell'azienda
+> * **L'utente dipendente addetto ai voli deve poter aggiungere un volo ai voli acquistabili
 ## Requisiti di Sistema
 > * **Il sistema permette di cercare soluzioni volo esclusivamente per date future**
 > * **Il sistema permette di selezionare aeroporto di partenza e arrivo (tra quelli nella base di dati), l’opzione “Solo Andata” oppure “A/R” e le relative date**
