@@ -181,6 +181,8 @@ Interfaccia Utente semplice ed intuitiva\
 **Frequency of Occurrence**: Continuo\
 **Open Issues**:
 
+***
+
 # Caso d’uso CD6: Aggiunta Dipendente
 **Scope**: Sistema Amministratore\
 **Level**: Obiettivo Utente\
@@ -204,7 +206,7 @@ Interfaccia Utente semplice ed intuitiva\
 **Extensions (or Alternative Flow)**:
 * L'amministratore chiude l’applicazione in un qualsiasi momento
 * In caso di errore nei dati inseriti il sistema suggerisce l’errore
-* Se viene inserita una email già in database, il sistema avvisa che l’utente è già esistente 
+* Se viene inserita una email già in database, il sistema aggiorna la password relativa 
 
 **Special Requirements**:
 Interfaccia Utente semplice ed intuitiva\
@@ -212,3 +214,71 @@ Interfaccia Utente semplice ed intuitiva\
 **Frequency of Occurrence**: Continuo\
 **Open Issues**:
 
+
+***
+
+# Caso d’uso CD7: Rimozione Dipendente
+**Scope**: Sistema Amministratore\
+**Level**: Obiettivo Utente\
+**Primary Actor**: Amministratore\
+**Stakeholders and Interests**:
+* _**Amministratore**_: vuole rimuovere un dipendente
+* _**Sistema**_: elabora richieste utente
+
+**Preconditions**:
+* L'amministratore dispone di connessione a internet
+* L'amministratore si trova nella pagina `Account`
+* L'amministratore è autenticato
+
+**Success Guarantee (or Postconditions)**: Dipendente rimosso\
+**Main Success Scenario (or Basic Flow)**:
+1. L'amministratore seleziona l'utente da rimuovere dalla lista
+1. L'amministratore seleziona il pulsante `Rimuovi`
+
+**Extensions (or Alternative Flow)**:
+* L'amministratore chiude l’applicazione in un qualsiasi momento
+* L'amministratore tenta di eliminare il proprio utente
+
+**Special Requirements**:
+Interfaccia Utente semplice ed intuitiva\
+**Technology and Data Variation List**:
+**Frequency of Occurrence**: Continuo\
+**Open Issues**:
+
+***
+
+# Caso d’uso CD8: Aggiunta di un volo
+**Scope**: Sistema Amministratore\
+**Level**: Obiettivo Utente\
+**Primary Actor**: Dipendente addetto ai voli\
+**Stakeholders and Interests**:
+* _**Dipendente**_: vuole aggiungere un volo
+* _**Sistema**_: elabora richieste utente
+
+**Preconditions**:
+* Il dipendente dispone di connessione a internet
+* Il dipendente si trova nella pagina `Account`
+* Il dipendente è autenticato
+
+**Success Guarantee (or Postconditions)**: Volo Aggiunto\
+**Main Success Scenario (or Basic Flow)**:
+1. Il dipendente seleziona l'aeroporto di partenza
+1. Il dipendente seleziona l'aeroporto di arrivo
+1. Il dipendente seleziona la data
+1. Il dipendente seleziona il pulsante `Aggiorna` per poter visualizzare i voli di quella giornata
+1. Il dipendente compila i campi per l'ora di partenza
+1. Il dipendente compila i campi per l'ora di arrivo
+1. Il dipendente compila il campo per il prezzo del volo
+1. Il dipendente compila il campo per i posti disponibili sul volo
+1. Il dipendente compila il campo per il numero del volo
+1. Il dipendente seleziona il pulsante `Aggiungi`
+
+**Extensions (or Alternative Flow)**:
+* Il dipendente chiude l’applicazione in un qualsiasi momento
+* In caso di errore nei dati inseriti il sistema suggerisce l’errore 
+
+**Special Requirements**:
+Interfaccia Utente semplice ed intuitiva\
+**Technology and Data Variation List**:
+**Frequency of Occurrence**: Continuo\
+**Open Issues**:
