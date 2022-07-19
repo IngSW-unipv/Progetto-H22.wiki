@@ -14,6 +14,8 @@
 > * **Il sistema permette l’acquisto di biglietti unicamente per l’utente autenticato, un passeggero alla volta**
 > * **Una volta che l’acquisto è confermato il sistema deve inviare una mail contenente i biglietti all’indirizzo email dell’utente**
 > * **Il sistema deve essere in grado di trovare gli ordini effettuati dall’utente autenticato**
+> * **Il sistema deve mostrare in tempo reale le modifiche effettuate dai dipendenti
+> * **Il sistema deve saper indirizzare alla pagina giusta l'utente in base al tipo di credenziali inserite
 
 ***
 
